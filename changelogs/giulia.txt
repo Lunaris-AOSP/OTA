@@ -1,6 +1,15 @@
 Changelog
 =========
 
+12/01/2026
+----------
+- Added OnePlus Parts: Core control, gpu and cpu frequency manager, game specific thermal and fps limits, and more (settings> system> OnePlus Parts)
+- Integrated Melody for Oppo/Oneplus headphone control (bluetooth settings > Earbud settings)
+- Added Duck RKP HAL
+- Fixed reconnection delay when toggling wifi
+- Fixed duplicate 1x camera lens in Aperture
+- Fixed various crashes and bugs across different camera modes in Aperture
+
 09/29/2026
 ----------
 - Added Bypass Charging support
