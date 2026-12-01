@@ -1,6 +1,10 @@
 Changelog
 =========
 
+27/11/2026
+---------------   
+Synced with latest source
+
 24/11/2026
 ---------------   
 • Switched to SW-NG kernel
