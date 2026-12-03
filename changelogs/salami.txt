@@ -1,5 +1,11 @@
 Changelog
 =========
+12/02/2026
+--------------- 
+- Update Device Tree
+- Updated Rom source to latest
+- updated and fixed OPcamera port
+
 08/16/2026
 --------------- 
 - Update Device Tree
@@ -7,6 +13,7 @@ Changelog
 - Added OPcamera port
 - Added Vibration Profiles from stock
 - Updated to Latest Resukisu and SUSFS
+
 05/09/2026
 --------------- 
 - Initial Official release
