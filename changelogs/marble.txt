@@ -1,6 +1,30 @@
 Changelog
 =========
 
+03/11/26
+- Introduce Smart Performance Profiles with per-app customization
+- Add Balanced+ and Performance+ profiles
+- Optimize CPU and GPU frequency management across performance profiles
+- Fix conflicts between global and per-app performance profiles
+- Prioritize Game Space profiles over per-app profiles
+- Add active performance profile indicator in Game Space
+- Improve performance profile switching and boost handling
+- Resolve CPU frequency cap and boost conflicts in Saver mode
+- Optimize gaming GPU frequency scaling
+- Introduce Smart Bluetooth Audio Profiles
+- Add Balanced, High Quality (LDAC), and Stable Bluetooth modes
+- Improve Bluetooth audio profile switching
+- Fix Bluetooth audio routing issues during profile switching
+- Address temporary screen freezes during Bluetooth device connection
+- Improve Bluetooth codec detection and status reporting
+- Restore saved Bluetooth audio profiles on reconnection
+- Improve bypass charging persistence across charger reconnections
+- Optimize SurfaceFlinger idle timer configuration
+- Optimize GPU idle timer for improved power efficiency
+- Upstream Linux kernel from 5.10.269 to 5.10.276
+- Merge additional upstream kernel fixes and improvements
+- Improve overall performance and power management
+
 **25/11/26**
 - Optimize Gaming and Default thermal profiles
 - Enable advanced display colors flag
