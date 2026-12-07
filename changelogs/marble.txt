@@ -1,7 +1,21 @@
 Changelog
 =========
 
-03/11/26
+07/12/26
+- Optimized ADPF, touch and app launch boosts.
+- Improved thermal profile management.
+- Reduced unnecessary background performance requests.
+- Restored the stock Adreno GPU driver stack, replacing v863.1.
+- Introduced Charge Boost controls.
+- Added manual bypass charging.
+- Added Bypass Charging Quick Settings tile.
+- Added persistent bypass charging preferences across charger reconnects.
+- Improved sunlight HBM transition handling.
+- Improved automatic brightness calibration.
+- Updated display refresh rate idle timeout.
+- Various under-the-hood improvements.
+
+03/12/26
 - Introduce Smart Performance Profiles with per-app customization
 - Add Balanced+ and Performance+ profiles
 - Optimize CPU and GPU frequency management across performance profiles
