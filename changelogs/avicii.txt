@@ -1,6 +1,17 @@
 Changelog
 =========
 
+08/12/2026
+- Introduce Nord Hub
+- Upstream Kernel to 4.19.325-cip137
+- Introduce boeffla_wl_blocker
+- Source Upstream
+- Switch to Lunaris Dolby
+- Merge some BPF Picks
+- Offload RCU callbacks from all CPUs
+- Switch to Kawase Darkmoon Blur
+- Optimize Blur Rendering
+
 14/11/2026
 - Sync with Source
 - Switch to Motorola Dolby Atmos
