@@ -1,6 +1,48 @@
 Changelog
 =========
 
+08/12/2026
+- Synced Latest Source
+- Redo Powerhint
+- Update blobs and carrier settings to A171WAAH.31-9-17
+- Import MotCamera5 + postproc
+- Inherit Dolby
+- Revamp LunarisDolby UI with Material 3 Expressive 
+- Added Studio Audio in Dolby, Similar to V4A
+- Add spatial audio
+- Add torch brightness control
+- Add GameBar performance overlay
+- Don't declare NFC on non-NFC SKUs
+- Disable eSIM on non-eSIM variants
+- Fix screen recorder AVC profile level
+- Show CPU temp in Celsius
+- Tweak SurfaceFlinger frame rate categories
+- Drop proprietary firmware
+- Drop KProfiles
+- SELinux fixes and cleanup
+- Introduce Moto Parts
+- Add bypass charging and charge current limit
+- Add memory tuning
+- Add per-app refresh rate and thermal profiles
+- Add live system monitor
+- Add UFS health and manual GC
+- Add Display Features and Game Mode
+- Revamp Moto Parts UI with M3E
+- Fix sysfs permissions and backends
+- Fix main switch toggles
+- Rename kernel to CarbonKernel
+- Add BakaSU + SUSFS v2.4.0
+- Add Boeffla wakelock blocker
+- Enable RCU lazy
+- Fix modem hang on a dead MHI ring
+- F2FS GC and fsync tweaks
+- ZRAM upstream updates
+- Power-efficient workqueues
+- Memory and copy_page optimizations
+- Block/loop fixes
+- BPF and SELinux optimizations
+- Fix drm/msm snprintf overflow
+
 18/11/2026
 - Implement Moto Parts
 - Add Dolby Atmos back
