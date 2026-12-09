@@ -1,6 +1,10 @@
 Changelog
 =========
 
+09/12/2026
+---------------
+- Synced with latest source
+
 19/11/2026
 ---------------
 - Fixed libperfmgr logspams

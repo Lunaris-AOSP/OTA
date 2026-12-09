@@ -1,6 +1,14 @@
 Changelog
 =========
 
+09/12/2026
+---------------
+- Synced with latest source
+- Udpated display calibration configs
+- Enabled HDR mode
+- Fixed reels/shorts color issues
+- No root by default
+
 22/11/2026
 ---------------
 - Added back ViperFX
