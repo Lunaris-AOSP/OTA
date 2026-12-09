@@ -1,6 +1,17 @@
 Changelog
 =========
 
+09/12/2026
+----------
+- Synced with latest source
+- Included pixel launcher
+- Fixed high frequency sound while in some games/apps
+- Fixed some games crash after opening
+- Fixed annoying sound while scrolling reels/playing songs
+- Added support for Duck RKP Hal
+- Tuned audio configs for better audio output
+- Many more underhood changes
+
 28/11/2026
 ----------
 - Synced with latest source
