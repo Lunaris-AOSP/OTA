@@ -1,5 +1,22 @@
 Changelog
 =========
+11/12/26
+- Improved overall system stability and responsiveness.
+- Refined Smart Performance Profiles (SPP).
+- Optimized Balanced and Battery Saver profiles.
+- Improved CPU and GPU frequency management.
+- Reduced unnecessary background monitoring overhead.
+- Improved performance profile switching.
+- Refined Game Space and GameBar integration.
+- Improved adaptive brightness configuration.
+- Refined haptic feedback and keyboard vibration.
+- Optimized charging service overhead.
+- Improved touch polling rate handling.
+- Removed unnecessary Smart Heat Monitor implementation.
+- Removed bundled firmware and enabled region-specific firmware support.
+- Updated device dependencies to use default repository branches.
+- Cleaned up redundant configurations and build flags.
+- Miscellaneous under-the-hood improvements.
 
 07/12/26
 - Optimized ADPF, touch and app launch boosts.
