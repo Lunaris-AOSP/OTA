@@ -1,6 +1,13 @@
 Changelog
 =========
 
+12/13/2026
+----------
+- Removed Duck RKP
+- Fixed PowerInsight current and capacity readings
+- Updated carrier configs from OOS
+- Refreshed Oneplus Parts UI and added display brightness controls
+
 12/01/2026
 ----------
 - Added OnePlus Parts: Core control, gpu and cpu frequency manager, game specific thermal and fps limits, and more (settings> system> OnePlus Parts)
