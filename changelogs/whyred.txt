@@ -1,6 +1,34 @@
 Changelog
 =========
 
+11/12/2026
+----------
+- Synced with latest source
+- Force the big core CPU governor to schedutil
+- Switch back into phoenix kernel
+- Switched into uclamp
+- Prevent Soterservice from crash
+- Use f2fs default for data 
+- Tune powerhint for performance
+- Updated surfaceflinger props
+- Switch to qti thermal hal
+- Fixed fastboot loop due to uclamp
+- Many more underhood changes
+
+27/11/2026
+----------
+- Synced with latest source
+- DeviceSettings: Add doze help strings dropped from devicesettings
+- rootdir: Drop setting ro.opengles.version via init
+- overlay: Disable Always On Display
+- Disable displayBlanksAfterDoze
+- Redesigned WhyredParts in Material 3 Expressive
+- Many more underhood changes
+
+19/11/2026
+----------
+- Synced with latest source
+
 22/09/2026
 ----------
 - Synced with latest source

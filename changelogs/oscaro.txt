@@ -1,6 +1,23 @@
 Changelog
 =========
 
+09/12/2026
+---------------
+- Synced with latest source
+
+19/11/2026
+---------------
+- Fixed libperfmgr logspams
+
+15/11/2026
+---------------
+- Synced with latest source
+- Implemented Torch strength control
+- Enable ADPF powerhint nodes 
+- Use TEO as cpuidle governor
+- Switch to stock BT stack
+- Use smoother blur algorithm
+
 04/08/2026
 ---------------
 - Synced with latest source

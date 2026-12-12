@@ -4,14 +4,14 @@
       "maintainer": "kibria5",
       "oem": "Xiaomi",
       "device": "garnet",
-      "filename": "Lunaris-AOSP-garnet-OFFICIAL-3.12-VANILLA-2026100519.zip",
-      "download": "https://sourceforge.net/projects/ghosuto/files/garnet/vanilla/Lunaris-AOSP-garnet-OFFICIAL-3.12-VANILLA-2026100519.zip/download",
-      "timestamp": 1791228111,
-      "md5": "9ecd4eded24ce9da15027a84e06af432",
-      "sha256": "87abccdeeed59bc4c18e71742b2f5967228cd2bcbad2011c20530fcf12e63c32",
-      "size": 2259924750,
-      "version": "3.12",
-      "os_patch_level": "2026-09-01",
+      "filename": "Lunaris-AOSP-garnet-OFFICIAL-3.13-VANILLA-2026112906.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/garnet/vanilla/Lunaris-AOSP-garnet-OFFICIAL-3.13-VANILLA-2026112906.zip/download",
+      "timestamp": 1795934736,
+      "md5": "3fe77d5913e9f230301883dac974d77c",
+      "sha256": "85b4d2586c6c4507e6171f2c9bddbdf78d34eaa3f7c96e202599118cdc7d7a42",
+      "size": 2131368523,
+      "version": "3.13",
+      "os_patch_level": "2026-11-01",
       "os_sdk_level": 36,
       "buildtype": "user",
       "forum": "https://xdaforums.com/t/rom-16-garnet-official-lunaris-aosp-android-16-for-for-redmi-note-13-pro-5g-poco-x6-5g.4764237/",
@@ -20,11 +20,11 @@
       "modem": "",
       "bootloader": "",
       "recovery": "https://sourceforge.net/projects/ghosuto/files/garnet/recovery/recovery.img/download",
-      "paypal": "https://telegra.ph/Support-Our-Build-Server-08-08",
+      "paypal": "https://telegra.ph/Support-Our-Build-Server-10-26",
       "telegram": "https://t.me/PG_Supports",
       "dt": "",
       "common-dt": "",
-      "kernel": "https://gitlab.com/sm7435-garnet/android_kernel_xiaomi_sm7435.git"
+      "kernel": "https://github.com/LineageOS/android_kernel_xiaomi_sm7435.git"
     }
   ]
 }
