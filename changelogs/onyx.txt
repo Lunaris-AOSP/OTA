@@ -1,6 +1,33 @@
 Changelog
 =========
 
+12/12/2026
+----------
+- Latest Lunaris AOSP 16.2 Source Synced
+- parts: Added Device Extras with per-app Thermal Limiter (CPU/GPU frequency caps) and QS tile
+- parts: Added live CPU usage, temperature, and frequency stats in Kernel Manager and Core Control
+- parts: Fixed device overheating while charging with screen off or locked
+- parts: Fixed Prime CPU frequencies (up to 3.21 GHz) missing in Kernel Manager options
+- parts: Fixed Clear Speaker no-sound issue and auto-stop during calls or audio mode changes
+- parts: Fixed Kernel/GPU Manager scroll flicker, duplicate Thermal title, and stale Selected app count
+- parts: Reordered Hardware Engines grid (GPU, Core Control, Kernel, Thermal) with M3 Expressive UI
+- leicacam: Fixed HDR10+ video recording encoding and kept 4K resolution in HDR10+ / Night Video
+- leicacam: Fixed front screen-flash brightness, HDR toggle reset, and Pro video EIS switching
+- leicacam: Fixed 120fps/240fps slow-motion playback speed, Beautify presets, and Live OCR on global/India builds
+- leicacam: Fixed watermark preview lag, thumbnail loading, and GainMap color leak when HDR is off
+- kernel: Reduced idle wakeups and screen-off battery drain (RCU lazy)
+- kernel: Fixed black-screen hang on shutdown caused by modem ring timeout
+- dolby: Synced with @hardware_dolby (Material 3 Expressive UI, Curve/Slider EQ views, app filters)
+- gamebar: Material Expressive UI revamp, new Color Picker, light-mode contrast fix, and SELinux fix
+- notgameturbo: Added alternate touch backend and restored last saved game mode values
+- display: Fixed auto-brightness not dimming properly in dark rooms and smoother brightness ramps
+- udfps: Improved screen-off and AOD fingerprint unlock reliability
+- audio: Fixed Dolby offload suspend, ULL sound issues, and added smoother 25-step headset volume curve
+- power: Tuned ADPF/WALT performance boosts and fixed active boosts not clearing on Battery Saver
+- wifi: Tuned Wi-Fi 7 / 6 GHz / scan backoff and cleaned up WCNSS config
+- network: Enabled VoNR by default across carriers and added 5G SA NR display fallback
+- system: Updated custom bionic, hardware/xiaomi, ZRAM/SSR tuning, and resolved SELinux denials and logspam
+
 17/11/2026
 ----------
 
