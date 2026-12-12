@@ -1,6 +1,19 @@
 Changelog
 =========
 
+13/12/2026
+----------
+- Synced with latest source
+- Removed duck rkp hal
+- overlay: Set Power Insight current divisor to -1
+- init: Always use lz4 for zram
+- init: Set 50% default ZRAM and tune VM swap
+- init: Reset readahead values for 128 always
+- audio: Stop auto-applying the Dolby music volume listener
+- audio: Remove audio-coupled haptics output port
+- completely fixed buzzing sound for all games & apps
+- Many more underhood changes
+
 09/12/2026
 ----------
 - Synced with latest source
