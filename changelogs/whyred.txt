@@ -1,6 +1,12 @@
 Changelog
 =========
 
+12/12/2026
+----------
+- Synced with latest source
+- Revert back all changes
+- Switched to sw v0.24.0
+
 11/12/2026
 ----------
 - Synced with latest source
