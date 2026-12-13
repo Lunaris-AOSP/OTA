@@ -1,5 +1,14 @@
 Changelog
 =========
+
+12/12/2026
+---------------
+- Tune LMKD properties
+- Set touch timer
+- Import QTI AIDL thermal HAL
+- Ksun v3.4.2 susfs v2.4.0
+- Misc Chnages and Improvement
+
 27/11/2026
 ---------------
 - Switch to libperf
