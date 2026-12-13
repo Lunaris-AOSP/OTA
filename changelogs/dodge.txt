@@ -1,6 +1,28 @@
 Changelog
 =========
 
+12/13/2026
+---------------
+-Synced with latest source
+-Rebased upon latest LOS trees
+-Retune thermal configs with cpu freq caps
+-Fixed buzzing noise in some games with mic enabled
+-Enabled single tap sensor node
+-More levels to flashlight strength
+-Retuned Auto brightness configs
+-Fixed some logspams and selinux denials
+-Auto brightness from PenguinOS official
+-Dropped DuckRKP hal (source side support dropped)
+-DolbyVision video playback fixup
+-Few more minor fixes & improvements
+-Dodge Hub (DeviceSettings):
+   • Full UI revamped to M3E style
+   • Added Kernel Manager (CPU,GPU,Zram controls)
+   • Added display saturation settings
+   • Switched to O-Haptics implementation
+   • Auto brightness customisations
+   • Added Clear speaker and USB OTG toggle
+
 11/22/2026
 ---------------
 -Synced with latest source
