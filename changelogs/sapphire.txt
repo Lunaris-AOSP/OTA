@@ -1,5 +1,10 @@
 Changelog
 =========
+14/12/2026
+---------------
+Update to Lunaris 3.14
+December 2026 security patch
+
 17/11/2026
 ---------------
 Migrate Miuicamera port 6.1 by @HiSiuDz
