@@ -1,6 +1,19 @@
 Changelog
 =========
 
+13/12/2026
+---------------   
+Synced with latest source
+clean up powerhint
+Redesigned Xiaomi parts with MD3 style
+LunarisDolby: Enable R8 optimization and resource shrinking
+LunarisDolby: Polish Material 3 Expressive UI redesign
+
+Kernel:
+Merged CIP v4.19.325-cip137.
+Merged CLO tag LA.UM.12.2.1.c26-01300-sdm660.0.
+Merged LineageOS/android_kernel_qcom_sdm660 kernel updates.
+
 27/11/2026
 ---------------   
 Synced with latest source
