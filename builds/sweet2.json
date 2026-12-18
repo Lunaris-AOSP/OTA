@@ -4,13 +4,15 @@
       "maintainer": "MiDoNaSR",
       "oem": "Xiaomi",
       "device": "Sweet2",
-      "filename": "Lunaris-AOSP-sweet2-OFFICIAL-3.11-GMS-2026062714.zip",
-      "download": "https://sourceforge.net/projects/ghosuto/files/sweet2/Lunaris-AOSP-sweet2-OFFICIAL-3.11-GMS-2026062714.zip/download",
-      "timestamp": 1782571655,
-      "md5": "e9dfc42da7118b7a780e91879d11144e",
-      "sha256": "1c6261bc5f6b65e2dcce9f32a46a6ad837013459bba30ee1dd16aef88213bca3",
-      "size": 2690343188,
-      "version": "3.11",
+      "filename": "Lunaris-AOSP-sweet2-OFFICIAL-3.14-GMS-2026121509.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/sweet2/Lunaris-AOSP-sweet2-OFFICIAL-3.14-GMS-2026121509.zip/download",
+      "timestamp": 1797324040,
+      "md5": "a2ac13efce7e13ec372bef694c35e491",
+      "sha256": "92f289709ca9f949445fbe323b01ad6304268dd8d7b62cc6ada477d187a81f2a",
+      "size": 2754261233,
+      "version": "3.14",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
       "buildtype": "user",
       "forum": "",
       "gapps": "",
@@ -20,9 +22,9 @@
       "recovery": "",
       "paypal": "",
       "telegram": "",
-      "dt": "",
-      "common-dt": "",
-      "kernel": ""
+      "dt": "https://github.com/MiDoNaSR545/android_device_xiaomi_sweet2",
+      "common-dt": "https://github.com/MiDoNaSR545/android_device_xiaomi_sm6150-common",
+      "kernel": "https://github.com/MiDoNaSR545/los_kernel_xiaomi_sm6150"
     }
   ]
 }

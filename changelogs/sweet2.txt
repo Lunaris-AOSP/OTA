@@ -1,5 +1,18 @@
 Changelog
 =========
+18/12/2026
+----------
+- Synced with latest Lunaris-AOSP 3.14 source (December 2026 security patch)
+- Major 120Hz UI smoothness, blur & PowerHAL overhaul:
+  - Fixed invalid PowerHAL frequencies, strengthened LAUNCH and 180ms INTERACTION tail, removed 24/7 EXPENSIVE_RENDERING GPU/CPU locks
+  - Moved SurfaceFlinger & HWC composer to HighPerformance/top-app scheduling and added cpuctl CPU share hierarchy
+  - Restored EAS task placement, tuned big.LITTLE migration & VM/LMKD watermarks, disabled uffd_gc, enabled USAP pool & speed-profile bg-dexopt
+- Fixed MiuiCamera Leica AI Scene crash (added stock camera DLC/LUT models), enabled Camera Pinner, and added CAMERA_LAUNCH/CAMERA_SHOT boosts
+- Improved aw8622x haptics (cached VBAT for <1ms click latency, stopped premature waveform cutoff, coalesced rapid compose bursts)
+- Fixed HBM node & Bypass Charging permissions/SELinux, ThermalService sconfig permissions, and IR blaster (/dev/lirc0)
+- Updated kernel with latest upstream sm6150 fixes (Goodix touch, 120Hz adreno_tz/KGSL/SDE fence optimizations, disabled bogus conn_therm, KernelSU updated)
+- Added Spatial Audio & Head Tracking support to LunarisDolby
+
 28/06/2026
 ----------
 - Synced with latest source
