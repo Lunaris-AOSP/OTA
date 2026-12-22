@@ -1,5 +1,20 @@
 Changelog
 =========
+22/12/2026
+- Switched to qti vibrator
+- Switched to libperf
+- Add Dolby again
+- Fixed dolby causing max clock on prime core
+- Implemented HDR
+- Implement ADPF
+- Fix Sepolicy issue for adpf
+- Tuned Powerhint
+- Enable VoNR for Jio
+- Fixed Powerinsight current divider
+- Switched to LHBM
+- Redo rounded corners
+- Misc changes
+
 05/07/2026
 ---------
 - Revert back to QTI from libperf
