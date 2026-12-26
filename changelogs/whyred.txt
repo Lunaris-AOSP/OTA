@@ -1,6 +1,10 @@
 Changelog
 =========
 
+26/12/2026
+----------
+- Synced with latest source
+
 12/12/2026
 ----------
 - Synced with latest source
