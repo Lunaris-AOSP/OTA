@@ -1,5 +1,11 @@
 Changelog
 =========
+26/12/2026
+---------
+- Synced 3.15 Latest Source Changes
+- Implement bypass charging QS tile (works without root)
+- Add SystemUl restart in restart advanced menu
+
 16/11/2026
 ---------
 - Synced Latest Source Changes
