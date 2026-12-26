@@ -1,5 +1,49 @@
 Changelog
 =========
+25/12/26
+# PERFORMANCE
+• New per-app CPU minimum clock floor (all clusters)
+• Tuned app launch, fling, install and keyboard boosts; cold launch 1500 ms
+• Lower interaction, rendering and sustained floors
+• Interaction boost now follows refresh rate
+• Tuned ADPF and WALT rate limits
+• Removed SPP and unused display/game power hints
+• 8 GB heap baseline, cache and property cleanup
+• Better input boost handling in kernel
+
+# BATTERY & CHARGING
+• 3 charging speed levels with new controls in XiaomiParts
+• Charging levels separated from thermal limits
+• Lower idle and video playback CPU floors
+• Fewer background wakeups (FPS monitor, XiaomiParts, Dolby)
+
+# GPU, GAMING & THERMAL
+• Adreno 863.1 OpenCL driver and compiler
+• GPU idle timer: 80 ms default, 1500 ms on interaction
+• Dedicated thermal profile for focused games
+
+# AUDIO
+• Dolby Atmos + Xiaomi Sound dual engine, separate on/off memory
+• MiSound tuned from HyperOS 3, softer bass
+• Retuned speaker and headphone bass
+• Fixed 10/15-band EQ frequencies
+• Liquid Glass Dolby UI and EQ improvements
+• Fixed repeated volume writes, removed duplicate modules
+• OnePlus 9R effects retained, legacy audio_effects.conf removed
+
+# KERNEL STABILITY & SECURITY
+• Memory management (MGLRU/memcg) fixes
+• Network, TCP, Bluetooth and f2fs fixes
+• USB accessory hardening and HID fixes
+• FUSE, tracing, LTO and watchdog module fixes
+• PASR fully disabled
+
+# DEVICE & BUILD
+• Removed Smart Bluetooth Audio
+• Added Mochy Music 10.5.0
+• Disabled BCR, removed status bar cutout padding change
+
+
 11/12/26
 - Improved overall system stability and responsiveness.
 - Refined Smart Performance Profiles (SPP).
