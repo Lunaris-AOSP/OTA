@@ -1,6 +1,15 @@
 Changelog
 =========
 
+27/12/2026
+---------------
+- Synced with v3.15 source
+- Fix HDR video playback
+- Switch to Sony Dolby
+- Swiched to AOSP Dialer
+- Allowed booting with a patched lk
+- Implement flashlight brigtness control
+
 24/07/2026
 ---------------   
 - Completey disable 6ghz hotspot (unsupported)

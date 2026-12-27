@@ -6,13 +6,15 @@
       "device": "op6893",
       "buildtype": "user",
       "forum": "https://xdaforums.com/f/oneplus-nord-2-5g.12375/",
-      "filename": "Lunaris-AOSP-op6893-OFFICIAL-3.12-GMS-2026072421.zip",
-      "download": "https://sourceforge.net/projects/ghosuto/files/op6893/Lunaris-AOSP-op6893-OFFICIAL-3.12-GMS-2026072421.zip/download",
-      "timestamp": 1784928421,
-      "md5": "50fe63fe0f164644960e5cc9694f31bb",
-      "sha256": "c57c241c2c70cc54b071f510da69934b2dfb9035a6d64bdb73bba82b5af9d470",
-      "size": 3486712074,
-      "version": "3.12",
+      "filename": "Lunaris-AOSP-op6893-OFFICIAL-3.15-GMS-2026122714.zip",
+      "download": "https://sourceforge.net/projects/ghosuto/files/op6893/Lunaris-AOSP-op6893-OFFICIAL-3.15-GMS-2026122714.zip/download",
+      "timestamp": 1798380077,
+      "md5": "dbdd18b3e0f862d813217336cb8399c0",
+      "sha256": "ffbe010c36ee91b89e7166485d1ae076611e026862e044aa95f6d942ebb4f2cb",
+      "size": 3171454210,
+      "version": "3.15",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
       "gapps": "",
       "firmware": "",
       "modem": "",
@@ -20,9 +22,9 @@
       "recovery": "https://sourceforge.net/projects/ghosuto/files/op6893/recovery",
       "paypal": "",
       "telegram": "https://t.me/ararchive_shan_rakh_discussion",
-      "dt": "https://github.com/Denniz-Cupida-Development/android_device_oplus_op6893",
+      "dt": "https://github.com/Denniz-Cupida-Development/android_device_oplus_op6893/tree/Lunaris-16.2",
       "common-dt": "",
-      "kernel": "https://github.com/Denniz-Cupida-Development/android_kernel_oplus_mt6893"
+      "kernel": "https://github.com/Denniz-Cupida-Development/android_kernel_oplus_mt6893/tree/Lunaris-16.2"
     }
   ]
 }
