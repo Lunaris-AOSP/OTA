@@ -21,3 +21,8 @@ Changelog
 -------------
 - Incude Thermal limit to XiaomiParts
 - Redesign Xiaomi Parts Ui
+
+28/12/2026
+-------------
+- Improve LHBM sync and enrollment stability
+- Fix Bluetooth software audio session for LDAC
