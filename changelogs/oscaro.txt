@@ -1,6 +1,14 @@
 Changelog
 =========
 
+29/12/2026
+---------------
+- Synced with latest source
+- Upgraded to 6.1.193 kernel [Clean flash mandatory]
+- Fully 64-bit blobs
+- Used common platform blobs from Oneplus Nord ce4 lite (camry)
+- Bring back all device side features from 5.4 builds
+
 09/12/2026
 ---------------
 - Synced with latest source
