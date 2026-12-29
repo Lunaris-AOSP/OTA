@@ -1,6 +1,13 @@
 Changelog
 =========
 
+29/12/2026
+---------------
+- Synced with latest source
+- Fixed some issues regarding audio playback
+- Tune poerhint for better blur performance
+- Few minor changes
+
 09/12/2026
 ---------------
 - Synced with latest source
