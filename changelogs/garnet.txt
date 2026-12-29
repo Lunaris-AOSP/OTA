@@ -1,5 +1,12 @@
 Changelog
 =========
+29/12/2026
+---------------
+- revert Tune LMKD properties
+- use low-end blur
+- cap shade blur radius
+- boost CPU and GPU while blur frames are rendered
+- Misc Chnages and Improvement
 
 12/12/2026
 ---------------
