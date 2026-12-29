@@ -1,6 +1,10 @@
 Changelog
 =========
 
+29/12/2026
+---------------
+- v3.15 Release
+
 22/12/2026
 ---------------
 - Synced with latest source
