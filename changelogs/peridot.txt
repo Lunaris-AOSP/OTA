@@ -1,5 +1,12 @@
 Changelog
 =========
+29/12/2026
+---------------
+- revert Tune LMKD properties
+- revert Set touch timer
+- Allow surfaceflinger to use the big cluster
+- Lower shade blur radius
+- Misc Chnages and Improvement
 
 12/12/2026
 ---------------
