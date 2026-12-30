@@ -1,6 +1,11 @@
 Changelog
 =========
 
+30/12/2026
+----------
+- Synced with latest source
+- Disable VOIP_RX echo reference for VOIP_TX
+
 13/12/2026
 ----------
 - Synced with latest source
