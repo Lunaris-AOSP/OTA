@@ -1,6 +1,10 @@
 Changelog
 =========
 
+01/01/2027(HOTFIX)
+----------
+- Fixed DT2W and Screen off Fingerprint Unlock
+
 31/12/2026
 ----------
 - Latest Lunaris AOSP 3.15 Source Synced
