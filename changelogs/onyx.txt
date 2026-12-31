@@ -1,6 +1,32 @@
 Changelog
 =========
 
+31/12/2026
+----------
+- Latest Lunaris AOSP 3.15 Source Synced
+- parts: Switched screen-on Default and Browser away from gaming thermal ceiling to normal profile
+- parts: Stopped idle and screen-off ThermalLimiter polling and made GPU telemetry lifecycle-aware
+- parts: Offloaded BootCompletedReceiver and CPU/GPU/Core sysfs I/O off main thread; restored display saturation on locked boot
+- leicacam: Added UltraRAW DNG support, custom Leica LUT filters with pill toggle, and 120Hz window refresh rate
+- leicacam: Enabled Front camera in Pro Photo/Video, Motion Tracking Focus at 60fps, and real-time 4K 60fps Video filters
+- leicacam: Added 10x rear video zoom, 2.0x ISZ zoom pill, physical lens Pro slider, and smooth 1x-2x Portrait zoom
+- leicacam: Added Monet dynamic accent toggle, custom watermark/font selectors, iris/flying animations, and Android touch haptics
+- leicacam: Enabled standalone QR code scanning without Xiaomi Scanner, offline Panorama/dial audio, and fixed Pro zoom/thumbnail bugs
+- kernel: Enabled power-efficient workqueues, wakelock GC, multi-charge thermal built-in, and lazy RCU on cmdline
+- kernel: Added UFS Hibern8 symbol mux XO clock, disabled unpopulated PMD802x sub-PMIC, and tuned bootargs (dropped page_poison)
+- kernel: Parked nt36532 touch IC in deep sleep without wake gestures, scoped wakeup hold, and fixed SPI resume lock stall
+- kernel: Added DSI LP1/LP2 power mode guard along with smcinvoke, qcedev, crypto-qti, and cam_res_mgr fixes
+- power: Tuned ADPF and WALT boosts (COLD_LAUNCH, FLING, INTERACTION, INSTALL, IME_OPEN) and removed indefinite idle/UI GPU/uclamp floors
+- display: Tuned 90Hz/120Hz SurfaceFlinger early budgets, idle timer sysprop, HDR threshold, low-lux floor, and Night Light min temp
+- udfps: Skipped blocking Doze proximity check for faster screen-off fingerprint unlock
+- performance: Pinned Vulkan libs, expanded Home pin budget, reduced foreground GC frequency, and fixed SystemUI cpu_therm thermistor zone
+- dolby: Synced LunarisDolby with @hardware_dolby and updated libqcodec2_dolbydecoderfilter from OS3.0.7.0.WOLMIXM
+- audio: Disabled VOIP_RX echo ref on VOIP_TX, fixed speaker VOIP priority, restored spatial routes, and updated Multi Audio in frameworks/av
+- wifi: Enabled Dual-STA concurrency, disabled RX wakelock, synced cnss wait, and suppressed WCNSS kmsg spam
+- network: Enabled global VoLTE/VoWiFi editing, preferred network types, and scoped 5G SA to Jio
+- system: Covered swapped UFS LUN names in genfs_contexts, resolved init/camera/HAL SELinux denials, updated custom bionic filter list, and enabled Smart Battery / Battery Defender config
+- Other more changes and improvements.
+
 12/12/2026
 ----------
 - Latest Lunaris AOSP 16.2 Source Synced
