@@ -1,6 +1,19 @@
 Changelog
 =========
 
+01/01/2027
+---------------
+-Synced with latest source 
+-Switched to 6.12 kernel 
+-Switched to rust impl for power and vibrator hal
+-Fixed AON service crashes
+-Fixed charging modes not working while screen on 
+-Switched to Dodge-CLO's Dolby Atmos/Vision implementation
+-Fine tuned powerhint for balanced usage
+-Fixed some issues with alert slider
+-Another attempt to fix buzzing noise in games
+-Few more under the hood fixes and improvements
+
 12/13/2026
 ---------------
 -Synced with latest source
