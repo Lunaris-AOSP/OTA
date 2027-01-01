@@ -1,6 +1,12 @@
 Changelog
 =========
 
+01/01/2027
+----------
+- Latest Lunaris AOSP 3.15 Source Sync
+- Addedd Lunaris Dolby
+- Dropped Viper4FX
+
 17/07/2026
 ----------
 - Latest Source Sync
