@@ -1,5 +1,36 @@
 Changelog
 =========
+02/01/27
+# AUDIO
+• Replaced Dolby Atmos and MiSound processing with the system-wide Mochy Music Equalizer
+• Added Graph and Bands editors, AutoEQ headphone profiles and automatic preamp adjustment
+• Added custom preset import and export
+• Added Android Spatializer for headphones, 8D Audio, room reverb and mono audio
+• Added loudness normalization, adjustable volume curves and a volume limit
+• EQ settings now carry over after switching outputs, finishing a recording or restarting the audio server
+• Stopped the EQ service when switched off and skipped redundant filter updates
+• Fixed overlapping tabs and preamp controls
+• Removed proprietary Dolby decoders and the duplicate DSP volume service
+
+# PERFORMANCE & THERMALS
+• Added nine per-app thermal profiles in XiaomiParts with automatic selection and manual overrides
+• Replaced the minimum CPU clock setting with an optional Performance+ mode for selected apps
+• Allowed background tasks on all four efficiency cores and lowered the background CPU cap
+• Removed the redundant video playback monitor and its power request
+• Increased ZRAM to 6 GiB on the 12 GB model and set storage read-ahead to 512 KiB
+
+# DISPLAY & RECORDING
+• Fixed picture-in-picture video locking the display to 60 Hz
+• Set the default peak refresh rate to 120 Hz and the touch timer to 1 second
+• Screen recording can now follow the display refresh rate or use a 60 FPS cap
+
+# CONNECTIVITY & DEVICE
+• Enabled automatic reconnection of Bluetooth profiles
+• Moved GPU and display interrupts off the CPU cores used for VoIP audio
+• Restored compatibility with Qualcomm's legacy RMNet interface
+• Narrowed the battery service’s sysfs permissions to fix recovery SELinux policy conflicts
+
+
 25/12/26
 # PERFORMANCE
 • New per-app CPU minimum clock floor (all clusters)
